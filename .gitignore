@@ -1,0 +1,22 @@
+# Build output
+build/
+
+# Object/binary files
+*.o
+*.out
+*.elf
+*.bin
+*.exe
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# OS/editor files
+.DS_Store
+.vscode/
+.idea/
